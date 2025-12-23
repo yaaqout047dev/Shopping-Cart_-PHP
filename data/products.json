@@ -1,0 +1,26 @@
+[
+    {
+        "id": 2,
+        "name": "Jonas Maxwell",
+        "old_price": "23",
+        "new_price": "850",
+        "description": "Amet eos est eum i",
+        "type": "new"
+    },
+    {
+        "id": 3,
+        "name": "Amir Morse",
+        "old_price": "505",
+        "new_price": "324",
+        "description": "Autem ut tempor ab e",
+        "type": "new"
+    },
+    {
+        "id": 4,
+        "name": "Lara Frank YQ",
+        "old_price": "327",
+        "new_price": "570",
+        "description": "Omnis quia incidunt",
+        "type": "best-sales"
+    }
+]
